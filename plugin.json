@@ -1,0 +1,1 @@
+{"name":"AVClass Attendance","slug":"attendance","version":"0.1.0","core":"^0.1","bootstrap":"src/Plugin.php","class":"AVClassAttendance\\Plugin","description":"Record attendance for class sessions."}
